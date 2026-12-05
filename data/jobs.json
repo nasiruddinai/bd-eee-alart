@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T06:34:01.207379+00:00",
-  "new_this_run": 0,
+  "last_updated": "2026-12-05T20:04:28.339742+00:00",
+  "new_this_run": 1,
   "jobs": [
     {
       "id": "a3bbaf460e",
@@ -71,23 +71,6 @@
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
-      "id": "ba4d4ac4ae",
-      "title": "Academic Life",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-05",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_life",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
       "id": "1b39e90c3f",
       "title": "Academic Calendar",
       "org": "IUT",
@@ -102,6 +85,23 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "4b966b4567",
+      "title": "Faculties and Department",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-05",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -938,8 +938,8 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
-      "id": "6395080568",
-      "title": "Art of Living",
+      "id": "ec20d1ffc6",
+      "title": "skill.jobs",
       "org": "Daffodil International University",
       "category": "private_uni",
       "tags": [
@@ -949,9 +949,9 @@
       ],
       "deadline": "See circular",
       "posted": "2026-12-05",
-      "is_new": false,
+      "is_new": true,
       "location": "Dhaka",
-      "apply_url": "https://artofliving.social/",
+      "apply_url": "https://skill.jobs/",
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
@@ -1348,8 +1348,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "4b966b4567",
-      "title": "Faculties and Department",
+      "id": "ba4d4ac4ae",
+      "title": "Academic Life",
       "org": "IUT",
       "category": "govt_uni",
       "tags": [
@@ -1358,11 +1358,28 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-04",
+      "posted": "2026-12-05",
       "is_new": false,
       "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_life",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "6395080568",
+      "title": "Art of Living",
+      "org": "Daffodil International University",
+      "category": "private_uni",
+      "tags": [
+        "Lecturer",
+        "EEE",
+        "Private Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-05",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://artofliving.social/",
+      "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
       "id": "66a6702391",
@@ -5067,23 +5084,6 @@
       "is_new": false,
       "location": "Rajshahi",
       "apply_url": "https://www.ruet.ac.bd/section_details/audit-cell",
-      "source_url": "https://www.ruet.ac.bd/notices"
-    },
-    {
-      "id": "529c03d9ab",
-      "title": "Central Instrument Workshop",
-      "org": "RUET",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-05-22",
-      "is_new": false,
-      "location": "Rajshahi",
-      "apply_url": "https://www.ruet.ac.bd/section_details/central-instrument-workshop",
       "source_url": "https://www.ruet.ac.bd/notices"
     }
   ]
