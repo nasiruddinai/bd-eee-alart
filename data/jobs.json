@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T05:24:46.785525+00:00",
+  "last_updated": "2026-12-12T21:47:14.707165+00:00",
   "new_this_run": 2,
   "jobs": [
     {
@@ -88,8 +88,8 @@
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
-      "id": "1b39e90c3f",
-      "title": "Academic Calendar",
+      "id": "4b966b4567",
+      "title": "Faculties and Department",
       "org": "IUT",
       "category": "govt_uni",
       "tags": [
@@ -101,7 +101,7 @@
       "posted": "2026-12-12",
       "is_new": false,
       "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -938,8 +938,8 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
-      "id": "6395080568",
-      "title": "Art of Living",
+      "id": "ec20d1ffc6",
+      "title": "skill.jobs",
       "org": "Daffodil International University",
       "category": "private_uni",
       "tags": [
@@ -951,7 +951,7 @@
       "posted": "2026-12-12",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://artofliving.social/",
+      "apply_url": "https://skill.jobs/",
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
@@ -1156,6 +1156,22 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
+      "id": "86bfcff461",
+      "title": "Our Founder",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-12",
+      "is_new": true,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/our-founder/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
       "id": "8fee626c98",
       "title": "Holding Company",
       "org": "Rahimafrooz",
@@ -1166,7 +1182,7 @@
       ],
       "deadline": "See circular",
       "posted": "2026-12-12",
-      "is_new": true,
+      "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/project/rabl",
       "source_url": "https://www.rahimafrooz.com/career"
@@ -1268,6 +1284,22 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
+      "id": "06505735ff",
+      "title": "Agora Limited",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-12",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/project/agora",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
       "id": "42475add17",
       "title": "Products & Services",
       "org": "Rahimafrooz",
@@ -1284,8 +1316,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "c8c25784a5",
-      "title": "Community",
+      "id": "24e0ccc931",
+      "title": "CSR & Others",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1294,7 +1326,7 @@
       ],
       "deadline": "See circular",
       "posted": "2026-12-12",
-      "is_new": false,
+      "is_new": true,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
       "source_url": "https://www.rahimafrooz.com/career"
@@ -1332,6 +1364,56 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
+      "id": "1b39e90c3f",
+      "title": "Academic Calendar",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-12",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "6395080568",
+      "title": "Art of Living",
+      "org": "Daffodil International University",
+      "category": "private_uni",
+      "tags": [
+        "Lecturer",
+        "EEE",
+        "Private Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-12",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://artofliving.social/",
+      "source_url": "https://daffodilvarsity.edu.bd/career"
+    },
+    {
+      "id": "c8c25784a5",
+      "title": "Community",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-12",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
       "id": "15891ca11a",
       "title": "Press Reports & Features",
       "org": "Rahimafrooz",
@@ -1346,56 +1428,6 @@
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/press-reports-features/",
       "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "06505735ff",
-      "title": "Agora Limited",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-12",
-      "is_new": true,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/project/agora",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "4b966b4567",
-      "title": "Faculties and Department",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-11",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "ec20d1ffc6",
-      "title": "skill.jobs",
-      "org": "Daffodil International University",
-      "category": "private_uni",
-      "tags": [
-        "Lecturer",
-        "EEE",
-        "Private Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-11",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://skill.jobs/",
-      "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
       "id": "b0a4d0f514",
@@ -5048,40 +5080,6 @@
       "is_new": false,
       "location": "Rajshahi",
       "apply_url": "https://www.MTE.ruet.ac.bd",
-      "source_url": "https://www.ruet.ac.bd/notices"
-    },
-    {
-      "id": "a56a482fdd",
-      "title": "Physics",
-      "org": "RUET",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-05-22",
-      "is_new": false,
-      "location": "Rajshahi",
-      "apply_url": "https://www.Phy.ruet.ac.bd",
-      "source_url": "https://www.ruet.ac.bd/notices"
-    },
-    {
-      "id": "f8c829bdbc",
-      "title": "Urban & Regional Planning",
-      "org": "RUET",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-05-22",
-      "is_new": false,
-      "location": "Rajshahi",
-      "apply_url": "https://www.URP.ruet.ac.bd",
       "source_url": "https://www.ruet.ac.bd/notices"
     }
   ]
