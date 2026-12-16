@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T09:42:23.962444+00:00",
-  "new_this_run": 0,
+  "last_updated": "2026-12-16T05:44:22.391713+00:00",
+  "new_this_run": 1,
   "jobs": [
     {
       "id": "a3bbaf460e",
@@ -13,7 +13,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/",
@@ -30,7 +30,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/",
@@ -47,7 +47,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "http://iutoic-dhaka.edu/admission",
@@ -64,7 +64,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/iut:-mission-&-vision",
@@ -81,7 +81,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_life",
@@ -98,10 +98,27 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "4b966b4567",
+      "title": "Faculties and Department",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -115,7 +132,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/institutes",
@@ -132,7 +149,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "http://library.iutoic-dhaka.edu/",
@@ -149,7 +166,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/student-statistics",
@@ -166,7 +183,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/publications",
@@ -183,7 +200,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/research/research_group",
@@ -200,7 +217,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/research/research-extension-advisory-services-and-publications",
@@ -217,7 +234,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/research/mou-and-linkage",
@@ -234,7 +251,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/discover_iut",
@@ -251,7 +268,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/culture_&_diversity",
@@ -268,7 +285,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/residence_and_cafeteria",
@@ -285,7 +302,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/halls-of-residence-female",
@@ -302,7 +319,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/games_&_sports",
@@ -319,7 +336,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/societies",
@@ -336,27 +353,10 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://iaec.iutoic-dhaka.edu/",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "29989bf13f",
-      "title": "Chancellor",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/administration/chancellor",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -370,7 +370,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/office_of_the_vice_chancellor",
@@ -387,7 +387,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/office-of-the-pro-vice-chancellor",
@@ -404,7 +404,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://registrar.iutoic-dhaka.edu",
@@ -421,7 +421,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/board-members",
@@ -438,7 +438,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/establishment_office",
@@ -455,7 +455,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/finance_and_accounts_office",
@@ -472,7 +472,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/planning_and_development_office",
@@ -489,7 +489,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "http://ict.iutoic-dhaka.edu/",
@@ -506,7 +506,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/medical-centre",
@@ -523,7 +523,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/committees",
@@ -540,7 +540,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/about-iut/former-directors-director-generals-vcs",
@@ -557,10 +557,27 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/rules-and-regulations",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "29989bf13f",
+      "title": "Chancellor",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-chancellor",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -574,7 +591,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-vice-chancellor",
@@ -591,7 +608,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-registrar",
@@ -608,7 +625,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-dean-fps",
@@ -625,7 +642,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-dean-(fet)",
@@ -642,7 +659,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/messages/message-from-dean-(fste)",
@@ -659,7 +676,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/news-letters",
@@ -676,7 +693,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/e-resources",
@@ -693,7 +710,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/2025-solemn-journey",
@@ -710,7 +727,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/iut-lms-manual",
@@ -727,7 +744,7 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://sis.iutoic-dhaka.edu",
@@ -744,7 +761,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://skill.jobs/join-daffodil-group/diu#JoinOurTalentCommunity",
@@ -761,7 +778,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/admission-contact",
@@ -778,7 +795,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/contact",
@@ -795,7 +812,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/copyright-issue",
@@ -812,7 +829,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/security-issues",
@@ -829,7 +846,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://webbackend.daffodilvarsity.edu.bd/photos/pdf/Report-on-traffic-mgt.pdf",
@@ -846,7 +863,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/location",
@@ -863,7 +880,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/corona",
@@ -880,7 +897,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodil.group/about/family-logo",
@@ -897,7 +914,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/bangladesh-corner",
@@ -914,7 +931,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://campuslife.daffodil.university/",
@@ -931,7 +948,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://it.daffodilvarsity.edu.bd",
@@ -948,7 +965,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://artofliving.social/",
@@ -965,7 +982,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/flipbook/diu-annual-report",
@@ -982,7 +999,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/flipbook/brochure",
@@ -999,7 +1016,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/prospectus",
@@ -1016,7 +1033,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/downloads",
@@ -1033,7 +1050,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/discount-partners",
@@ -1050,7 +1067,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://news.daffodilvarsity.edu.bd/",
@@ -1067,7 +1084,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/students",
@@ -1084,7 +1101,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/teachers",
@@ -1101,7 +1118,7 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/administration",
@@ -1117,7 +1134,7 @@
         "Electronics"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/",
@@ -1133,7 +1150,7 @@
         "Electronics"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/",
@@ -1149,10 +1166,218 @@
         "Electronics"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-15",
+      "posted": "2026-12-16",
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/about-us/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "5e6496cc8d",
+      "title": "Milestones",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/milestones/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "c524d64676",
+      "title": "Awards & Achievement",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/awards-achievement/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "c9156246e2",
+      "title": "Our Businesses",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/companies/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "3c3a911a08",
+      "title": "Companies",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/companies/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "f3fd98ac98",
+      "title": "Other Ventures",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "b0a4d0f514",
+      "title": "Core Knowledge",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "1159b0af7b",
+      "title": "MetroNet Bangladesh Ltd.",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "42475add17",
+      "title": "Products & Services",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/our-products/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "29372a6129",
+      "title": "Sustainability",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "2c25f6f123",
+      "title": "Rural Services Foundation",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/rural-services-foundation-rsf/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "15891ca11a",
+      "title": "Press Reports & Features",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/press-reports-features/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "c8c25784a5",
+      "title": "Community",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
+      "source_url": "https://www.rahimafrooz.com/career"
+    },
+    {
+      "id": "1ae3479f69",
+      "title": "swiss-watch.cc",
+      "org": "Rahimafrooz",
+      "category": "industry",
+      "tags": [
+        "Industry",
+        "Electronics"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-16",
+      "is_new": true,
+      "location": "Dhaka",
+      "apply_url": "https://www.swiss-watch.cc",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1188,102 +1413,6 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "5e6496cc8d",
-      "title": "Milestones",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/milestones/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "c524d64676",
-      "title": "Awards & Achievement",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/awards-achievement/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "c9156246e2",
-      "title": "Our Businesses",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/companies/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "3c3a911a08",
-      "title": "Companies",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/companies/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "f3fd98ac98",
-      "title": "Other Ventures",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "1159b0af7b",
-      "title": "MetroNet Bangladesh Ltd.",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
       "id": "06505735ff",
       "title": "Agora Limited",
       "org": "Rahimafrooz",
@@ -1297,22 +1426,6 @@
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://www.rahimafrooz.com/project/agora",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "42475add17",
-      "title": "Products & Services",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/our-products/",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1332,55 +1445,6 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "29372a6129",
-      "title": "Sustainability",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "2c25f6f123",
-      "title": "Rural Services Foundation",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-15",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/rural-services-foundation-rsf/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "4b966b4567",
-      "title": "Faculties and Department",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-14",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/faculties_&_departments",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
       "id": "ec20d1ffc6",
       "title": "skill.jobs",
       "org": "Daffodil International University",
@@ -1396,54 +1460,6 @@
       "location": "Dhaka",
       "apply_url": "https://skill.jobs/",
       "source_url": "https://daffodilvarsity.edu.bd/career"
-    },
-    {
-      "id": "c8c25784a5",
-      "title": "Community",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-12",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/social-initiatives/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "15891ca11a",
-      "title": "Press Reports & Features",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-12",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/press-reports-features/",
-      "source_url": "https://www.rahimafrooz.com/career"
-    },
-    {
-      "id": "b0a4d0f514",
-      "title": "Core Knowledge",
-      "org": "Rahimafrooz",
-      "category": "industry",
-      "tags": [
-        "Industry",
-        "Electronics"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-11",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
-      "source_url": "https://www.rahimafrooz.com/career"
     },
     {
       "id": "66a6702391",
@@ -5063,23 +5079,6 @@
       "is_new": false,
       "location": "Rajshahi",
       "apply_url": "https://www.ME.ruet.ac.bd",
-      "source_url": "https://www.ruet.ac.bd/notices"
-    },
-    {
-      "id": "4781509744",
-      "title": "Mechatronics Engineering",
-      "org": "RUET",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-05-22",
-      "is_new": false,
-      "location": "Rajshahi",
-      "apply_url": "https://www.MTE.ruet.ac.bd",
       "source_url": "https://www.ruet.ac.bd/notices"
     }
   ]
