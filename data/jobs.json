@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T00:13:49.714691+00:00",
+  "last_updated": "2026-12-22T13:43:08.714641+00:00",
   "new_this_run": 0,
   "jobs": [
     {
@@ -173,23 +173,6 @@
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
-      "id": "d0d7ee50dc",
-      "title": "Publications",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-22",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/publications",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
       "id": "be7b4d4345",
       "title": "Research Group",
       "org": "IUT",
@@ -340,6 +323,23 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/societies",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "ec26e861fd",
+      "title": "Office of International Affairs and External Communications",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-22",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://iaec.iutoic-dhaka.edu/",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -510,23 +510,6 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/administration/medical-centre",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "ec26e861fd",
-      "title": "Office of International Affairs and External Communications",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-22",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://iaec.iutoic-dhaka.edu/",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -938,6 +921,23 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
+      "id": "93715d975c",
+      "title": "DIU IT Section Daffodil International",
+      "org": "Daffodil International University",
+      "category": "private_uni",
+      "tags": [
+        "Lecturer",
+        "EEE",
+        "Private Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-22",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://it.daffodilvarsity.edu.bd",
+      "source_url": "https://daffodilvarsity.edu.bd/career"
+    },
+    {
       "id": "6395080568",
       "title": "Art of Living",
       "org": "Daffodil International University",
@@ -1237,8 +1237,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "b0a4d0f514",
-      "title": "Core Knowledge",
+      "id": "f3fd98ac98",
+      "title": "Other Ventures",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1253,8 +1253,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "1159b0af7b",
-      "title": "MetroNet Bangladesh Ltd.",
+      "id": "b0a4d0f514",
+      "title": "Core Knowledge",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1265,7 +1265,7 @@
       "posted": "2026-12-22",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
+      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1349,8 +1349,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "f3fd98ac98",
-      "title": "Other Ventures",
+      "id": "1159b0af7b",
+      "title": "MetroNet Bangladesh Ltd.",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1361,7 +1361,7 @@
       "posted": "2026-12-22",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
+      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1381,21 +1381,21 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "93715d975c",
-      "title": "DIU IT Section Daffodil International",
-      "org": "Daffodil International University",
-      "category": "private_uni",
+      "id": "d0d7ee50dc",
+      "title": "Publications",
+      "org": "IUT",
+      "category": "govt_uni",
       "tags": [
-        "Lecturer",
+        "Faculty",
         "EEE",
-        "Private Uni"
+        "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-21",
+      "posted": "2026-12-22",
       "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://it.daffodilvarsity.edu.bd",
-      "source_url": "https://daffodilvarsity.edu.bd/career"
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/publications",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
       "id": "86bfcff461",
