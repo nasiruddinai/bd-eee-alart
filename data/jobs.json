@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T13:43:08.714641+00:00",
+  "last_updated": "2026-12-22T22:54:15.335084+00:00",
   "new_this_run": 0,
   "jobs": [
     {
@@ -88,23 +88,6 @@
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
-      "id": "1b39e90c3f",
-      "title": "Academic Calendar",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-22",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
       "id": "4b966b4567",
       "title": "Faculties and Department",
       "org": "IUT",
@@ -170,6 +153,23 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/student-statistics",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "d0d7ee50dc",
+      "title": "Publications",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-22",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/publications",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -1237,8 +1237,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "f3fd98ac98",
-      "title": "Other Ventures",
+      "id": "b0a4d0f514",
+      "title": "Core Knowledge",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1253,8 +1253,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "b0a4d0f514",
-      "title": "Core Knowledge",
+      "id": "1159b0af7b",
+      "title": "MetroNet Bangladesh Ltd.",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1265,7 +1265,7 @@
       "posted": "2026-12-22",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
+      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1349,8 +1349,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "1159b0af7b",
-      "title": "MetroNet Bangladesh Ltd.",
+      "id": "f3fd98ac98",
+      "title": "Other Ventures",
       "org": "Rahimafrooz",
       "category": "industry",
       "tags": [
@@ -1361,7 +1361,7 @@
       "posted": "2026-12-22",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://www.rahimafrooz.com/metronet-bangladesh-ltd/",
+      "apply_url": "https://www.rahimafrooz.com/core-knowledge/",
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
@@ -1381,8 +1381,8 @@
       "source_url": "https://www.rahimafrooz.com/career"
     },
     {
-      "id": "d0d7ee50dc",
-      "title": "Publications",
+      "id": "1b39e90c3f",
+      "title": "Academic Calendar",
       "org": "IUT",
       "category": "govt_uni",
       "tags": [
@@ -1394,7 +1394,7 @@
       "posted": "2026-12-22",
       "is_new": false,
       "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/publications",
+      "apply_url": "https://www.iutoic-dhaka.edu/academics/academic_calendar",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
