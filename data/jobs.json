@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:00:14.504857+00:00",
+  "last_updated": "2026-12-25T13:16:36.835842+00:00",
   "new_this_run": 0,
   "jobs": [
     {
@@ -136,23 +136,6 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/academics/institutes",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "c5c05c4a99",
-      "title": "work in the Students' Reading Rooms of the IUT Library, the reading facility has been",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-25",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "http://library.iutoic-dhaka.edu/",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -323,6 +306,23 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/campus_life/games_&_sports",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
+      "id": "75027ccba1",
+      "title": "Societies",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-25",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "https://www.iutoic-dhaka.edu/campus_life/societies",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -955,23 +955,6 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
-      "id": "ec20d1ffc6",
-      "title": "skill.jobs",
-      "org": "Daffodil International University",
-      "category": "private_uni",
-      "tags": [
-        "Lecturer",
-        "EEE",
-        "Private Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-25",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://skill.jobs/",
-      "source_url": "https://daffodilvarsity.edu.bd/career"
-    },
-    {
       "id": "d2dbb1b83c",
       "title": "DIU Annual Report",
       "org": "Daffodil International University",
@@ -1037,6 +1020,23 @@
       "is_new": false,
       "location": "Dhaka",
       "apply_url": "https://daffodilvarsity.edu.bd/article/downloads",
+      "source_url": "https://daffodilvarsity.edu.bd/career"
+    },
+    {
+      "id": "3ce01da4a7",
+      "title": "Discount Partners",
+      "org": "Daffodil International University",
+      "category": "private_uni",
+      "tags": [
+        "Lecturer",
+        "EEE",
+        "Private Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-25",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://daffodilvarsity.edu.bd/discount-partners",
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
@@ -1108,8 +1108,8 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
-      "id": "75027ccba1",
-      "title": "Societies",
+      "id": "c5c05c4a99",
+      "title": "work in the Students' Reading Rooms of the IUT Library, the reading facility has been",
       "org": "IUT",
       "category": "govt_uni",
       "tags": [
@@ -1118,15 +1118,15 @@
         "Govt Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "is_new": false,
       "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/campus_life/societies",
+      "apply_url": "http://library.iutoic-dhaka.edu/",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
-      "id": "3ce01da4a7",
-      "title": "Discount Partners",
+      "id": "ec20d1ffc6",
+      "title": "skill.jobs",
       "org": "Daffodil International University",
       "category": "private_uni",
       "tags": [
@@ -1135,10 +1135,10 @@
         "Private Uni"
       ],
       "deadline": "See circular",
-      "posted": "2026-12-24",
+      "posted": "2026-12-25",
       "is_new": false,
       "location": "Dhaka",
-      "apply_url": "https://daffodilvarsity.edu.bd/discount-partners",
+      "apply_url": "https://skill.jobs/",
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
