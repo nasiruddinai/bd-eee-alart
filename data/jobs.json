@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T13:16:36.835842+00:00",
+  "last_updated": "2026-12-25T22:35:36.813611+00:00",
   "new_this_run": 0,
   "jobs": [
     {
@@ -139,6 +139,23 @@
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
+      "id": "c5c05c4a99",
+      "title": "work in the Students' Reading Rooms of the IUT Library, the reading facility has been",
+      "org": "IUT",
+      "category": "govt_uni",
+      "tags": [
+        "Faculty",
+        "EEE",
+        "Govt Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-25",
+      "is_new": false,
+      "location": "Gazipur",
+      "apply_url": "http://library.iutoic-dhaka.edu/",
+      "source_url": "https://www.iutoic-dhaka.edu/notices"
+    },
+    {
       "id": "f06972ed0c",
       "title": "Student Statistics",
       "org": "IUT",
@@ -170,23 +187,6 @@
       "is_new": false,
       "location": "Gazipur",
       "apply_url": "https://www.iutoic-dhaka.edu/publications",
-      "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "be7b4d4345",
-      "title": "Research Group",
-      "org": "IUT",
-      "category": "govt_uni",
-      "tags": [
-        "Faculty",
-        "EEE",
-        "Govt Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-25",
-      "is_new": false,
-      "location": "Gazipur",
-      "apply_url": "https://www.iutoic-dhaka.edu/research/research_group",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
     },
     {
@@ -955,6 +955,23 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
+      "id": "ec20d1ffc6",
+      "title": "skill.jobs",
+      "org": "Daffodil International University",
+      "category": "private_uni",
+      "tags": [
+        "Lecturer",
+        "EEE",
+        "Private Uni"
+      ],
+      "deadline": "See circular",
+      "posted": "2026-12-25",
+      "is_new": false,
+      "location": "Dhaka",
+      "apply_url": "https://skill.jobs/",
+      "source_url": "https://daffodilvarsity.edu.bd/career"
+    },
+    {
       "id": "d2dbb1b83c",
       "title": "DIU Annual Report",
       "org": "Daffodil International University",
@@ -1108,8 +1125,8 @@
       "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
-      "id": "c5c05c4a99",
-      "title": "work in the Students' Reading Rooms of the IUT Library, the reading facility has been",
+      "id": "be7b4d4345",
+      "title": "Research Group",
       "org": "IUT",
       "category": "govt_uni",
       "tags": [
@@ -1121,25 +1138,8 @@
       "posted": "2026-12-25",
       "is_new": false,
       "location": "Gazipur",
-      "apply_url": "http://library.iutoic-dhaka.edu/",
+      "apply_url": "https://www.iutoic-dhaka.edu/research/research_group",
       "source_url": "https://www.iutoic-dhaka.edu/notices"
-    },
-    {
-      "id": "ec20d1ffc6",
-      "title": "skill.jobs",
-      "org": "Daffodil International University",
-      "category": "private_uni",
-      "tags": [
-        "Lecturer",
-        "EEE",
-        "Private Uni"
-      ],
-      "deadline": "See circular",
-      "posted": "2026-12-25",
-      "is_new": false,
-      "location": "Dhaka",
-      "apply_url": "https://skill.jobs/",
-      "source_url": "https://daffodilvarsity.edu.bd/career"
     },
     {
       "id": "82ab97e0b1",
